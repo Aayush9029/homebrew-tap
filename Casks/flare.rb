@@ -4,7 +4,7 @@ cask "flare" do
 
   url "https://github.com/Aayush9029/Flare/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Flare-#{version.csv.first}.dmg"
   name "Flare"
-  desc "Floating quick chat for ChatGPT and other AI providers"
+  desc "Floating AI chat with screenshots and OpenAI voice"
   homepage "https://github.com/Aayush9029/Flare"
 
   livecheck do
