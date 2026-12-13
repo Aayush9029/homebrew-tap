@@ -1,11 +1,11 @@
 cask "flare" do
-  version "0.8.0,64"
-  sha256 "152a46259815f587a217b3015d9a4bba267aab89a5bf6cef3118f76ad8666cfc"
+  version "0.8.0,69"
+  sha256 "ce53a0d6900fa32676e4295036f005ad4fc25474bc4f97a0f1550ed965efc841"
 
-  url "https://github.com/Aayush9029/Flare/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Flare-#{version.csv.first}.dmg"
+  url "https://github.com/Aayush9029/flare-releases/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Flare-#{version.csv.first}.dmg"
   name "Flare"
   desc "Floating AI chat with screenshots and OpenAI voice"
-  homepage "https://github.com/Aayush9029/Flare"
+  homepage "https://aayush9029.github.io/flare-releases/"
 
   livecheck do
     url :url
