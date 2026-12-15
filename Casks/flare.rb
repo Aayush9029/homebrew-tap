@@ -1,6 +1,6 @@
 cask "flare" do
-  version "0.8.0,80"
-  sha256 "4dc7ea1cbc56c0007fe5f9780d8ab811ca1d96828a96a306b3b7010c213ac1ca"
+  version "0.8.0,94"
+  sha256 "50b5a62bbb220cd67f59dd77dfbb94b3193c84866ba1812d66531a3032c2ab1b"
 
   url "https://github.com/Aayush9029/flare-releases/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Flare-#{version.csv.first}.dmg"
   name "Flare"
