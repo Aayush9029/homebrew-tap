@@ -1,8 +1,8 @@
 class SafariSharedMcp < Formula
   desc "Share one Safari automation session across local MCP clients"
   homepage "https://github.com/Aayush9029/safari-shared-mcp"
-  url "https://github.com/Aayush9029/safari-shared-mcp/releases/download/v0.1.0/safari-shared-mcp-0.1.0-universal-macos.dmg"
-  sha256 "6e14cccb11bb720bbdfbbb2738c219e4452a15decaf9365b8f76725778936845"
+  url "https://github.com/Aayush9029/safari-shared-mcp/releases/download/v0.1.0/safari-shared-mcp-0.1.0-universal-macos.tar.gz"
+  sha256 "ef11c068dc74b00a03a56e47bfbe44c1893190e2633f228e74ae6f9478ea3338"
   license "MIT"
 
   depends_on macos: :sequoia
