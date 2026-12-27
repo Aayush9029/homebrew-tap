@@ -29,3 +29,9 @@ Register `safari-shared` as a stdio MCP server. Run the absolute path printed by
 ## Troubleshooting
 
 Use `safari-shared-mcp status` for routine checks. Use `safari-shared-mcp status --tabs` for handles and any titles or URLs that Safari supplies. Keep that output local. An idle service starts when a client connects. Check the registered command and Safari settings before considering a restart. Replacing or uninstalling the service ends the shared session for everyone using it.
+
+## Named profiles
+
+The normal session deletes its sign-ins and data when it ends. Use it for almost everything.
+
+Only when a task needs the same sign-in on a later day, call `list_profiles`, then `open_profile` with a `name`, or `create_profile` with a `name` and a `reason`. Other agents cannot use Safari while a profile is open, so call `close_profile` as soon as you finish. Call `delete_profile` when the task ends for good. Session cookies are not kept, so some sites ask for the sign-in again.
