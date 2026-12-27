@@ -340,6 +340,20 @@ brew install aayush9029/tap/pix
 
 ---
 
+<a href="https://github.com/Aayush9029/safari-shared-mcp"><img src="assets/safari-shared-mcp.png" width="130" align="left" alt="safari-shared-mcp"></a>
+
+### [safari-shared-mcp](https://github.com/Aayush9029/safari-shared-mcp)
+
+Give each agent its own tab in one shared Safari session.
+
+```
+brew install aayush9029/tap/safari-shared-mcp
+```
+
+<br clear="left">
+
+---
+
 <a href="https://github.com/Aayush9029/seedr"><img src="assets/seedr.png" width="130" align="left" alt="seedr"></a>
 
 ### [seedr](https://github.com/Aayush9029/seedr)
@@ -470,7 +484,7 @@ brew install aayush9029/tap/wiki
 
 This repo also ships [Agent Skills](https://skills.sh) for each tool.
 
-Available skills: `aads`, `apple-mail-exporter`, `bump`, `calen`, `cast`, `doq`, `findertags`, `goping`, `haze`, `hn`, `huectl`, `icn`, `loca`, `meow`, `netscanner`, `nit`, `noz`, `peek`, `seedr`, `sip`, `spu`, `strata`, `swearjar`, `tmail`, `watts`, `wiki`.
+Available skills: `aads`, `apple-mail-exporter`, `bump`, `calen`, `cast`, `doq`, `findertags`, `goping`, `haze`, `hn`, `huectl`, `icn`, `loca`, `meow`, `netscanner`, `nit`, `noz`, `peek`, `safari-shared-mcp`, `seedr`, `sip`, `spu`, `strata`, `swearjar`, `tmail`, `watts`, `wiki`.
 
 ```bash
 npx skills add Aayush9029/homebrew-tap
