@@ -1,8 +1,8 @@
 class Tmail < Formula
   desc "Disposable email in your terminal"
   homepage "https://github.com/Aayush9029/tmail"
-  url "https://github.com/Aayush9029/tmail/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "30d13da6b655e00ca3035b9a931b125aa862bcc7c71e4e19a9414c7a13bcd4cd"
+  url "https://github.com/Aayush9029/tmail/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3815d659a244fdfee2b4e91ccb3edf802f9e1db6ebe9c22c4b0101cdb4e6f50c"
   license "MIT"
   depends_on "go" => :build
 
