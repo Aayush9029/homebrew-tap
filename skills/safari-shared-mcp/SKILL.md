@@ -32,6 +32,4 @@ Use `safari-shared-mcp status` for routine checks. Use `safari-shared-mcp status
 
 ## Named profiles
 
-The normal session deletes its sign-ins and data when it ends. Use it for almost everything.
-
-Only when a task needs the same sign-in on a later day, call `list_profiles`, then `open_profile` with a `name`, or `create_profile` with a `name` and a `reason`. Other agents cannot use Safari while a profile is open, so call `close_profile` as soon as you finish. Call `delete_profile` when the task ends for good. Session cookies are not kept, so some sites ask for the sign-in again.
+The normal session deletes its sign-ins when nobody uses it. Only when a later day needs the same sign-in, use the `profiles` tool: `list`, then `open` with a `name`, or `create` with a `name` and a `reason`. An open profile keeps other agents out of Safari, so use `close` as soon as you finish. Use `delete` when the task ends for good. Session cookies are not kept, so some sites ask for the sign-in again.
