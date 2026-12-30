@@ -388,6 +388,20 @@ brew install aayush9029/tap/sip
 
 ---
 
+<a href="https://github.com/Aayush9029/spamurai"><img src="assets/spamurai.png" width="130" align="left" alt="spamurai"></a>
+
+### [spamurai](https://github.com/Aayush9029/spamurai)
+
+Cut spam out of Apple Messages
+
+```
+brew install aayush9029/tap/spamurai
+```
+
+<br clear="left">
+
+---
+
 <a href="https://github.com/Aayush9029/spu"><img src="assets/spu.png" width="130" align="left" alt="spu"></a>
 
 ### [spu](https://github.com/Aayush9029/spu)
