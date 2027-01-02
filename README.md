@@ -486,11 +486,25 @@ brew install aayush9029/tap/wiki
 
 ---
 
+<a href="https://github.com/Aayush9029/ytrs"><img src="assets/ytrs.png" width="130" align="left" alt="ytrs"></a>
+
+### [ytrs](https://github.com/Aayush9029/ytrs)
+
+Download video, audio and playlists with a terminal picker or a local API
+
+```
+brew install aayush9029/tap/ytrs
+```
+
+<br clear="left">
+
+---
+
 ## Skills
 
 This repo also ships [Agent Skills](https://skills.sh) for each tool.
 
-Available skills: `aads`, `apple-mail-exporter`, `bump`, `calen`, `cast`, `doq`, `findertags`, `goping`, `haze`, `hn`, `huectl`, `icn`, `loca`, `meow`, `netscanner`, `nit`, `noz`, `peek`, `safari-shared-mcp`, `seedr`, `sip`, `spamurai`, `spu`, `strata`, `swearjar`, `tmail`, `watts`, `wiki`.
+Available skills: `aads`, `apple-mail-exporter`, `bump`, `calen`, `cast`, `doq`, `findertags`, `goping`, `haze`, `hn`, `huectl`, `icn`, `loca`, `meow`, `netscanner`, `nit`, `noz`, `peek`, `safari-shared-mcp`, `seedr`, `sip`, `spamurai`, `spu`, `strata`, `swearjar`, `tmail`, `watts`, `wiki`, `ytrs`.
 
 ```bash
 npx skills add Aayush9029/homebrew-tap
