@@ -5,23 +5,23 @@ class Ytrs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "fa4b447ee865a8a3fbd98751fa8dc8d296ff5fcff3252a1fb5f2af73be3a3c05"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.3/ytrs-0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "83f05859d5c5e90356000078d50abe342056d2ebcdeb72f44533d5300e08d754"
     end
     on_intel do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "19ecb0ed1d1f4e1298294c51dc7b243d9c21ffe5e37077ed82cd37a3fcdc0d9e"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.3/ytrs-0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "76490b57f2e541663581dc0c5408b84a795e9bc6427d0af16198c3dfe485388c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "855f6a905ab1db0ca5b150cdd6f41b7e529d01ecc1b71030912b3d35e73076e0"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.3/ytrs-0.1.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e95158da93bc7ce72de9b205961d1d7e400fafe6bf3a677c35ee2ad6ad71c4f1"
     end
     on_intel do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6cca9dce3892b2a68ccd77f7eb86c18058d3c75b2d541c09915226fbc98a5d68"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.3/ytrs-0.1.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "eb5f081cecb0bf19e14fbaf97af497938ae8425383d19c1a41c2b0ab1f9ec73f"
     end
   end
 
