@@ -5,23 +5,23 @@ class Ytrs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.1/ytrs-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "99b307205d0f5cdb479ca91bf5b77768659cda3e4d4b0da4853d90669dd974f2"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "fa4b447ee865a8a3fbd98751fa8dc8d296ff5fcff3252a1fb5f2af73be3a3c05"
     end
     on_intel do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.1/ytrs-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "bc1cab5ffa7c5e6676491f7bdb57ddc146fb63f70ba667ec8eda7220271a5282"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "19ecb0ed1d1f4e1298294c51dc7b243d9c21ffe5e37077ed82cd37a3fcdc0d9e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.1/ytrs-0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3280537990363bcdd9e6aed75bc48ead6f48dcc75ddf2771b20e3d4b96eb22e6"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "855f6a905ab1db0ca5b150cdd6f41b7e529d01ecc1b71030912b3d35e73076e0"
     end
     on_intel do
-      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.1/ytrs-0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5265992e57db24f19dbf8c99895d16fd6a23d129c45475b5bea082fef58f3d64"
+      url "https://github.com/Aayush9029/ytrs/releases/download/v0.1.2/ytrs-0.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6cca9dce3892b2a68ccd77f7eb86c18058d3c75b2d541c09915226fbc98a5d68"
     end
   end
 
@@ -34,6 +34,7 @@ class Ytrs < Formula
   end
 
   test do
+    assert_path_exists doc/"vendor/nanocodec-dsp/docs/licenses/libavc/NOTICE"
     assert_match version.to_s, shell_output("#{bin}/ytrs --version")
     route = JSON.parse(shell_output("#{bin}/ytrs --agent --route https://example.org/example.mp4"))
     assert_equal "generic", route.first.fetch("family")
